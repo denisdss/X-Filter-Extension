@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Country Filter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="badge">X</div>
+        <div>
+          <div class="title">Country Filter</div>
+          <div class="subtitle">Hide posts by author region</div>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label class="label" for="token">X API Bearer Token</label>
+        <input id="token" class="input" type="password" placeholder="Paste your bearer token" />
+        <div class="hint">Required to fetch profile location via API.</div>
+      </section>
+
+      <section class="panel">
+        <label class="label" for="search">Search countries</label>
+        <input id="search" class="input" type="text" placeholder="Type to filter list" />
+        <div class="list" id="countryList"></div>
+      </section>
+
+      <section class="panel">
+        <label class="label" for="customTerms">Custom match terms (optional)</label>
+        <textarea id="customTerms" class="textarea" rows="2" placeholder="Example: Sao Paulo, Berlin"></textarea>
+        <div class="hint">Comma separated terms matched against profile location.</div>
+      </section>
+
+      <div class="actions">
+        <button id="clearCache" class="btn secondary">Clear cache</button>
+        <div id="status" class="status">Saved</div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
